@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder product image</title>
+  <desc id="desc">Editable placeholder image for product catalogue content.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)" rx="32"/>
+  <rect x="120" y="120" width="960" height="560" fill="#f8fafc" rx="24" stroke="#94a3b8" stroke-dasharray="8 8"/>
+  <text x="600" y="400" text-anchor="middle" font-size="42" fill="#334155" font-family="Inter, Arial, sans-serif">[Editable Product Image Placeholder]</text>
+</svg>
