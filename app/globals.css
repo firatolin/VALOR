@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #0f172a;
+  --blue: #0369a1;
+  --green: #047857;
+  --warm: #d97706;
+}
+
+body {
+  color: var(--navy);
+}
+
+section {
+  scroll-margin-top: 88px;
+}
+
+.card-animate {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-animate:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
